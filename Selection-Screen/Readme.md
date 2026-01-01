@@ -1,10 +1,12 @@
 ## Introduction/Introdução
 
 **en-US** 🇺🇸🇺🇸
+
 Site made for training, focused on the usage of a fundamental concept in the creation of web pages, the usage of DOM in HTML (Document Object Mode), specifically in it's usage and manipulation of it to make dynamic webpages.
 This project also focuses on the more formal parts of creating a project and it's necessary workflow, optimized not only for me, but for other coders alike.
 
 **pt-BR** 🇧🇷🇧🇷
+
 Site feito para treino, com foco na utilização de um conceito fundamental na criação de páginas web, o uso de DOM em HTML (Document Object Mode), especificamente em seu uso e manipulação dele para criar páginas web dinâmicas. 
 Esse projeto também foca nas partes mais formais da criação de um projeto e sua workflow necessária, otimizado não somente para mim, mas outros programadores iguais.
 
