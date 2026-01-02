@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Nise Sega Sonic';
+    src: url(./assets/fonts/nise-sega-sonic/NiseSegaSonic.TTF);
+}
+
+header h1 {
+    /* -webkit-text-fill-color: yellow; */
+    /* -webkit-text-stroke-width: 5px; */
+    /* -webkit-text-stroke-color: red; */
+    }
+    /* I am worried code like this may not be compatible on other browser, 
+    I saw that these commands are not that compatible, gotta test this later Ig */
+
+    /* before I forget here are where I found the fonts 
+    https://fontmeme.com/fonts/nise-sega-sonic-font/ */
+
+    /* blog that learns how to achieve a similiar affect
+    https://kinsta.com/blog/css-text-outline/ */
+
+    /* color pallete reference
+    https://www.brandcolorcode.com/sonic-the-hedgehog */
